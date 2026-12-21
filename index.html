@@ -1,0 +1,201 @@
+<DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+    
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elabd Clinic | عيادة العبد</title>
+
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet"
+
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+</head>
+
+<body>
+      
+
+    <!-- Header -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-brain"></i>
+
+                <span>Elabd Clinic</span> 
+
+            </a>
+<ul class="nav-links">
+
+    <li>
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            الرئيسية
+        </a>
+    </li>
+
+    <li>
+        <a href="index.html#about">
+            <i class="fa-solid fa-user-doctor"></i>
+            عن الطبيب
+        </a>
+    </li>
+
+    <li>
+        <a href="contact.html">
+            <i class="fa-solid fa-envelope"></i>
+            تواصل معنا
+        </a>
+    </li>
+
+</ul>
+
+            <a href="#booking" class="booking-btn">
+
+                احجز موعدك
+
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <main>
+     
+
+        <section id="home" class="hero">
+            <div class="hero-image">
+                <img src="moaz.jpeg" alt="د.معاذالعبد">
+            </div>
+
+            <div class="hero-content">
+
+    <h1>د. معاذ العبد</h1>
+
+    <h2 class="hero-specialty">
+        أخصائي جراحة المخ والأعصاب والعمود الفقري والقسطرة المخية
+    </h2>
+
+    <div class="hero-qualification">
+        حاصل على درجة الماجستير في جراحة المخ والأعصاب
+    </div>
+
+    <a href="#booking" class="hero-btn">
+        <i class="fa-regular fa-calendar-days"></i>
+        احجز موعدك الآن
+    </a>
+
+
+
+<div class="hero-features">
+
+    <div class="feature">
+        <i class="fa-solid fa-shield-heart"></i>
+        <span>رعاية طبية متميزة</span>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-brain"></i>
+        <span>مواكبة أحدث التقنيات</span>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-user-doctor"></i>
+        <span>اهتمام بكل حالة</span>
+    </div>
+
+</div>
+</div>
+
+        </section>
+
+<section id="booking" class="booking-section">
+
+    <div class="booking-form">
+
+        <!-- Exit Button -->
+        <button type="button" class="exit-btn" onclick="closeBooking()">
+            &times;
+        </button>
+
+        <h2>احجز موعدك</h2>
+
+        <form id="bookingForm" novalidate>
+
+    <label for="patientName">الاسم بالكامل</label>
+    <input type="text" id="patientName" name="patientName"
+           placeholder="اكتب اسمك" required>
+
+    <label for="patientAge">السن</label>
+    <input type="number" id="patientAge" name="patientAge"
+           placeholder="أدخل السن" required>
+
+    <label for="patientPhone">رقم الهاتف</label>
+    <input type="tel" id="patientPhone" name="patientPhone"
+           placeholder="01xxxxxxxxx" required>
+
+    <label for="bookingDate">تاريخ الكشف</label>
+    <input type="text" id="bookingDate" name="bookingDate"
+           placeholder="اختار تاريخ الكشف" required>
+
+    <div class="time-field" id="timeField" style="display: none;">
+
+        <label>اختار موعد الكشف</label>
+
+        <div class="time-options" id="timeOptions"></div>
+
+        <input type="hidden" id="bookingTime" name="bookingTime">
+
+    </div>
+
+    <button type="submit">إرسال طلب الحجز</button>
+
+</form>
+<div class="success-message" id="successMessage">
+
+    <div class="success-icon">
+        <i class="fa-solid fa-circle-check"></i>
+    </div>
+
+    <h2>تم حجز موعدك بنجاح!</h2>
+
+    <p>شكرًا لثقتك في Elabd Clinic</p><br>
+    <p style="color: red;">الرجاء الحضور قبل الموعد ب 20 دقيقة </p>
+
+    <div class="success-details">
+        <p>تاريخ الكشف: <span id="successDate"></span></p>
+        <p>موعد الكشف: <span id="successTime"></span></p>
+    </div>
+
+    <button type="button" onclick="closeBooking()">
+        إغلاق
+    </button>
+
+</div>
+
+    </div>
+
+</section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+<script src="https://npmcdn.com/flatpickr/dist/l10n/ar.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

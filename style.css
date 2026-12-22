@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+
+
 /* General Settings */
 * {
     box-sizing: border-box;
@@ -5,7 +8,7 @@
 
 body {
     margin: 0;
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Amiri', sans-serif;
     background-color: #f7f8f5;
     color: #26352f;
 }
@@ -31,6 +34,7 @@ body {
     font-weight: bold;
     color: #526b5c;
     text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 .logo i {
@@ -73,17 +77,12 @@ body {
 
 /* Hero Section */
 .hero {
-    min-height: 550px;
+  min-height: calc(100vh - 80px);
     padding: 80px 7%;
     display: flex;
     align-items: center;
-    background: radial-gradient(circle at 85% 30%, #a0ccab 0%,
-    transparent 36% ) , 
-    linear-gradient(120deg,
-         #8ebd8e,
-    #f7f8f5) 
-   
-
+    background: url("contact-bg.jpeg") center center / cover no-repeat;
+    
 }
 .hero-content {
     flex: 1.2;
@@ -94,6 +93,8 @@ body {
     align-items: center;
     text-align: center;
     gap: 18px;
+    margin-right: auto;
+    margin-left: auto;
 }
 
 .hero-content .subtitle {
@@ -191,6 +192,7 @@ body {
     object-position: center 25%;
     border-radius: 180px 180px 20px 20px;
     border: 6px solid #e2eae2;
+    margin-left: 35px;
 }
 
 .hero-content {

@@ -129,7 +129,7 @@ function generateTimeSlots() {
 
     const selectedDate = document.querySelector("#bookingDate").value;
 
-    for (let minutes = 18 * 60; minutes < 22 * 60; minutes += 10) {
+    for (let minutes = 18 * 60; minutes < 22 * 60; minutes += 15) {
 
         let hours = Math.floor(minutes / 60);
         let mins = minutes % 60;
